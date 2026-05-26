@@ -23,6 +23,8 @@ local function setup()
   awake.infoPanel.setup()
   awake.mapper.setup()
   awake.matrix.setup()
+  awake.deck.setup()
+  awake.maps.setup()
 
   -- Then set our UI default view
   awake.layout.selectTab(awake.layout.lowerRightTabData, "all")
@@ -56,6 +58,7 @@ local function teardown()
   end
 
   awake.mapper.teardown()
+  if awake.maps then awake.maps.teardown() end
   awake.layout.teardown()
   awake = nil
 end

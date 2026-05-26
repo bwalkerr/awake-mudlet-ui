@@ -10,5 +10,11 @@
     },
     {
       "name": "karma"
+    },
+    {
+      "name": "stats"
+    },
+    {
+      "name": "pools"
     }
   ]

@@ -67,4 +67,6 @@ function awake.infoPanel.setup()
   awake.infoPanel.credstik.setup()
   awake.infoPanel.condition.setup()
   awake.infoPanel.karma.setup()
+  awake.infoPanel.stats.setup()
+  awake.infoPanel.pools.setup()
 end
